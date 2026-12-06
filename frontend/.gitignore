@@ -1,0 +1,13 @@
+# Node
+backend/node_modules/
+frontend/node_modules/
+
+# Python
+ml-service/.venv/
+ml-service/__pycache__/
+*.pyc
+
+# Vite build
+frontend/dist/
+
+# Local database (optional)
